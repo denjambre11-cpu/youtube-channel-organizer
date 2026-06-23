@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Channel Organizer",
+  "version": "1.0.0",
+  "description": "Sorts the YouTube channels you're subscribed to into niches (gaming, music, tech, ...) and downloads them as JSON.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+/* YouTube Channel Organizer — panel styles. All selectors are prefixed
+   .ytno- so nothing here can affect YouTube's own page. */
+
+.ytno-panel {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2147483647;
+  width: 320px;
+  max-height: 72vh;
+  display: flex;
+  flex-direction: column;
+  background: #0f0f0f;
+  color: #fff;
+  border: 1px solid #303030;
+  border-radius: 12px;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 13px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+.ytno-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: #212121;
+}
+
+.ytno-title { font-weight: 600; font-size: 14px; }
+
+.ytno-collapse {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+}
+.ytno-collapse:hover { color: #fff; }
+
+.ytno-body { padding: 12px; overflow-y: auto; }
+.ytno-collapsed .ytno-body { display: none; }
+
+.ytno-status { margin: 0 0 10px; color: #cfcfcf; line-height: 1.4; }
+
+.ytno-primary {
+  width: 100%;
+  padding: 9px 12px;
+  background: #3ea6ff;
+  color: #0f0f0f;
+  border: none;
+  border-radius: 18px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+.ytno-primary:hover { background: #65b8ff; }
+.ytno-primary:disabled { opacity: 0.6; cursor: default; }
+
+.ytno-actions { display: flex; gap: 8px; margin: 12px 0; }
+.ytno-btn {
+  flex: 1;
+  padding: 7px 8px;
+  background: #272727;
+  color: #fff;
+  border: 1px solid #3f3f3f;
+  border-radius: 16px;
+  cursor: pointer;
+  font-size: 12px;
+}
+.ytno-btn:hover { background: #3a3a3a; }
+
+.ytno-section {
+  margin: 6px 0;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.ytno-section-head {
+  padding: 7px 10px;
+  background: #1d1d1d;
+  cursor: pointer;
+  font-weight: 600;
+  user-select: none;
+}
+.ytno-list { display: flex; flex-direction: column; }
+.ytno-row {
+  display: block;
+  padding: 6px 10px;
+  color: #3ea6ff;
+  text-decoration: none;
+  border-top: 1px solid #232323;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ytno-row:hover { background: #181818; text-decoration: underline; }
